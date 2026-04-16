@@ -1,0 +1,7 @@
+{
+    "device" : "SampleDrive_01",
+    "method" : "DoD 5220.22M",
+    "passes" : 3,
+    "verify" : 1,
+    "output_dir" : "."
+}

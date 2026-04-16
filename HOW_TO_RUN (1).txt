@@ -1,0 +1,88 @@
+================================================
+   UEE - HOW TO RUN ON WINDOWS (Step by Step)
+   Team Athena
+================================================
+
+STEP 1: DOWNLOAD GCC COMPILER
+───────────────────────────────
+1. Open Chrome/Edge browser
+2. Go to: https://winlibs.com
+3. Scroll down to "Release versions"
+4. Download: WinLibs GCC (UCRT) - Win64 - ZIP file
+   (It will be named something like winlibs-x86_64-...zip)
+5. Extract the ZIP file to C:\gcc
+   (So you should have C:\gcc\bin\gcc.exe)
+
+STEP 2: ADD GCC TO PATH
+───────────────────────────────
+1. Press Windows key, search "Environment Variables"
+2. Click "Edit the system environment variables"
+3. Click "Environment Variables" button
+4. Under "System Variables", find "Path" and click Edit
+5. Click "New" and type: C:\gcc\bin
+6. Click OK, OK, OK
+7. Close and reopen Command Prompt
+
+STEP 3: DOWNLOAD YOUR UEE CODE
+───────────────────────────────
+1. Go to your GitHub repository
+2. Click green "Code" button → "Download ZIP"
+3. Extract the ZIP to your Desktop
+4. You should see: main.c, config.json, README.md
+
+STEP 4: COMPILE THE CODE
+───────────────────────────────
+1. Open Command Prompt (search "cmd" in Start)
+2. Navigate to your folder:
+   Type: cd Desktop\UEE
+   Press Enter
+3. Compile:
+   Type: gcc main.c -o uee.exe
+   Press Enter
+4. If no errors appear = SUCCESS!
+
+STEP 5: RUN THE PROGRAM
+───────────────────────────────
+1. In the same Command Prompt, type:
+   uee.exe
+   Press Enter
+2. You should see the UEE menu!
+
+STEP 6: TEST IT
+───────────────────────────────
+- Press 1 for Basic Mode
+  → Type any device name (e.g. TestDrive)
+  → Select wipe method (press 1 for Fill with Zeros)
+  → Press y to confirm
+  → Watch it simulate!
+  → A certificate .txt file will be created!
+
+- Press 2 for Advanced Mode
+  → Press Enter (uses config.json automatically)
+  → Press y to confirm
+  → It reads config.json and runs the wipe!
+
+================================================
+   FOR DEMO VIDEO (record your screen):
+================================================
+1. Download OBS Studio (free): https://obsproject.com
+2. Or use Windows built-in: Press Win + G
+3. Record yourself running the program
+4. Show Basic Mode wipe + certificate generation
+5. Show Advanced Mode with config.json
+
+================================================
+   UPLOAD TO GITHUB:
+================================================
+1. Go to github.com and log in
+2. Click "+" → "New repository"
+3. Name it: UEE-Unified-Ease-Erase
+4. Click "Create repository"
+5. Click "uploading an existing file"
+6. Drag and drop: main.c, config.json, README.md
+7. Click "Commit changes"
+8. Copy the URL from browser = YOUR SUBMISSION LINK!
+
+================================================
+   That's it! You're done! 🎉
+================================================
